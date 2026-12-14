@@ -1,0 +1,8 @@
+[speech]
+backend = "faster-whisper"
+model = "small"          # распознавание: small лучше base для акцента/русского
+language = "kk"          # казахский: автоопределение путает его с азербайджанским
+tts_backend = "piper"          # ru/kk через Piper, en через Kokoro
+voice_id = "auto"        # язык голоса выбирается по тексту ответа
+voice_speed = 1.0
+compute_type = "int8"
