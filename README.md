@@ -30,7 +30,7 @@ mic ─► openWakeWord "hey_jarvis" ─► record until 1.5 s of silence ─►
 
 ```bash
 # 1. OpenJarvis installer, pointed at this repository instead of upstream
-export OPENJARVIS_REPO_URL=https://github.com/<you>/my-jarvis.git
+export OPENJARVIS_REPO_URL=https://github.com/adam-team/my-jarvis.git
 curl -fsSL https://open-jarvis.github.io/OpenJarvis/install.sh | bash
 
 # 2. Voice add-ons: speech packages, Piper voices, wake word, config, shell commands
